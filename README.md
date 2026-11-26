@@ -52,3 +52,10 @@ Excel | Data Analysis | Pivot Tables | Pivot Charts | Data Visualization | Dashb
 Aspiring Data Analyst
 
 GitHub: viveksharma-data
+
+
+---
+
+## Dashboard Preview
+
+![Vrinda Store Dashboard](Vrinda%20Store%20.png)
